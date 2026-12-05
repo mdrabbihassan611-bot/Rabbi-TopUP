@@ -7,7 +7,9 @@
     "default:Banner 2.jpg"
   ],
   "quick": null,
-  "images": null,
+  "images": {
+    "pop": "img-pop-1796478218755.png"
+  },
   "prod": null,
   "texts": null
 }
