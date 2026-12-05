@@ -2,8 +2,8 @@
   "logo": "logo-1796470067312.png",
   "ffBanner": null,
   "banners": [
-    "default:Banner 1.jpg",
     "banner-1796478122499-4292.jpg",
+    "default:Banner 1.jpg",
     "default:Banner 2.jpg"
   ],
   "quick": null,
