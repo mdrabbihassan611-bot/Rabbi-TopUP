@@ -6,20 +6,7 @@
     "default:Banner 1.jpg",
     "default:Banner 2.jpg"
   ],
-  "quick": [
-    {
-      "label": "Telegram",
-      "url": "https://t.me/rabbistore"
-    },
-    {
-      "label": "Join Group",
-      "url": "https://chat.whatsapp.com/Cjj2ixWkjIZKp9oXeK7p3V?s=cl&p=a&iam=2"
-    },
-    {
-      "label": "YouTube",
-      "url": ""
-    }
-  ],
+  "quick": null,
   "images": {
     "pop": "img-pop-1796478218755.png"
   },
